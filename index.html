@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Music League - All Submissions (fixed)</title>
+<style>
+body { font-family: Arial, Helvetica, sans-serif; margin: 20px; background: #111; color: #eee; }
+.container { max-width: 1100px; margin: 0 auto; }
+h1 { text-align: center; margin-bottom: 6px; }
+#search { width: 100%; padding: 10px; font-size: 16px; margin-bottom: 12px; border-radius: 6px; border: 1px solid #444; background:#222; color:#eee; }
+.tablewrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+th, td { padding: 8px 10px; text-align: left; border-bottom: 1px solid #333; overflow: hidden; text-overflow: ellipsis; }
+th { position: sticky; top: 0; background: #0f0f0f; z-index: 2; }
+tr:nth-child(even) td { background: #101010; }
+.round { width: 18%; min-width: 140px; max-width: 220px; white-space: nowrap; }
+.artist { width: 36%; min-width: 220px; max-width: 420px; white-space: nowrap; }
+.title { width: 46%; min-width: 320px; white-space: normal; word-wrap: break-word; }
+.no-results { padding: 20px; text-align: center; color: #ccc; }
+.small { font-size: 13px; color: #bbb; }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Music League — All Submissions</h1>
+<p class="small">Use the search box to filter by artist, track title, or round (filename). Filtering is instantaneous. Column widths are fixed so they won't reflow while you type.</p>
+<input id="search" placeholder="Type to filter (artist, track title, round)..." autofocus>
+<div class="tablewrap">
+<table id="songs">
+<thead><tr><th class="round">Round</th><th class="artist">Artist</th><th class="title">Track Title</th></tr></thead>
+<tbody>
+
+<tr><td class='round'>Earworms</td><td class='artist'>B.A. Baracus Band</td><td class='title'>The Littlest Hobo</td></tr>
+<tr><td class='round'>Earworms</td><td class='artist'>Derek &amp; The Dominos</td><td class='title'>Layla</td></tr>
+<tr><td class='round'>Earworms</td><td class='artist'>Tones And I</td><td class='title'>Dance Monkey</td></tr>
+<tr><td class='round'>Earworms</td><td class='artist'>Mark Morrison</td><td class='title'>Return of the Mack</td></tr>
+<tr><td class='round'>Earworms</td><td class='artist'>SNAP!</td><td class='title'>The Power</td></tr>
+<tr><td class='round'>Earworms</td><td class='artist'>Gogol Bordello</td><td class='title'>Start Wearing Purple</td></tr>
+<tr><td class='round'>Earworms</td><td class='artist'>Pitbull, Kesha</td><td class='title'>Timber</td></tr>
+<tr><td class='round'>Earworms</td><td class='artist'>HYYTS</td><td class='title'>Singing Your Name</td></tr>
+<tr><td class='round'>Earworms</td><td class='artist'>Harry Nilsson</td><td class='title'>Coconut</td></tr>
+<tr><td class='round'>Earworms</td><td class='artist'>Verna Felton</td><td class='title'>Bibbidi-Bobbidi-Boo - From  Cinderella  Soundtrack</td></tr>
+<tr><td class='round'>Earworms</td><td class='artist'>Super Furry Animals</td><td class='title'>Golden Retriever</td></tr>
+<tr><td class='round'>Earworms</td><td class='artist'>Gwen Stefani</td><td class='title'>What You Waiting For?</td></tr>
+<tr><td class='round'>Earworms</td><td class='artist'>Tenacious D</td><td class='title'>Tribute</td></tr>
+<tr><td class='round'>Earworms</td><td class='artist'>Orchestral Manoeuvres In The Dark</td><td class='title'>Enola Gay</td></tr>
+<tr><td class='round'>Earworms</td><td class='artist'>DJ Zinc, Ms. Dynamite</td><td class='title'>Wile Out</td></tr>
+<tr><td class='round'>Earworms</td><td class='artist'>BNXN</td><td class='title'>Bad Man Wicked</td></tr>
+<tr><td class='round'>Earworms</td><td class='artist'>Wet Leg</td><td class='title'>Chaise Longue</td></tr>
+<tr><td class='round'>Jingle bells </td><td class='artist'>Kate Nash</td><td class='title'>I Hate You This Christmas</td></tr>
+<tr><td class='round'>Jingle bells </td><td class='artist'>Batfoot!</td><td class='title'>All I Want for Christmas Is You</td></tr>
+<tr><td class='round'>Jingle bells </td><td class='artist'>Adolphe Adam, Luciano Pavarotti, National Philharmonic Orchestra, Kurt Herbert Adler</td><td class='title'>Cantique de Noël  O Holy Night / Minuit, chrétiens  (Orch. Gamley)</td></tr>
+<tr><td class='round'>Jingle bells </td><td class='artist'>Danny Elfman, Paul Reubens, Catherine O&#x27;Hara</td><td class='title'>Kidnap The Sandy Claws</td></tr>
+<tr><td class='round'>Jingle bells </td><td class='artist'>Bob Dylan</td><td class='title'>Must Be Santa</td></tr>
+<tr><td class='round'>Jingle bells </td><td class='artist'>The Squire Of Gothos</td><td class='title'>All I Want For Christmas Is Bass</td></tr>
+<tr><td class='round'>Jingle bells </td><td class='artist'>venbee, goddard.</td><td class='title'>messy in heaven</td></tr>
+<tr><td class='round'>Jingle bells </td><td class='artist'>Aretha Franklin</td><td class='title'>Joy to the World</td></tr>
+<tr><td class='round'>Jingle bells </td><td class='artist'>Donny Hathaway</td><td class='title'>This Christmas</td></tr>
+<tr><td class='round'>Jingle bells </td><td class='artist'>Khruangbin</td><td class='title'>Christmas Time Is Here</td></tr>
+<tr><td class='round'>Jingle bells </td><td class='artist'>Loose Tapestries, Me Innit</td><td class='title'>Can&#x27;t Wait for Christmas (feat. Me Innit)</td></tr>
+<tr><td class='round'>Jingle bells </td><td class='artist'>Bob Rivers</td><td class='title'>The Restroom Door Said,  Gentleman</td></tr>
+<tr><td class='round'>Jingle bells </td><td class='artist'>Pete &amp; Bas</td><td class='title'>You Know It&#x27;s Christmas</td></tr>
+<tr><td class='round'>Jingle bells </td><td class='artist'>Billie Holiday</td><td class='title'>I&#x27;ve Got My Love To Keep Me Warm - Yesking Remix</td></tr>
+<tr><td class='round'>Jingle bells </td><td class='artist'>Bobby Helms</td><td class='title'>Jingle Bell Rock</td></tr>
+<tr><td class='round'>Jingle bells </td><td class='artist'>Early &#x27;50s recording by Cowboy Timmy</td><td class='title'>Mr. Hankey the Christmas Poo</td></tr>
+<tr><td class='round'>Rave anthems </td><td class='artist'>Fixate, Double 99</td><td class='title'>Ripgroove</td></tr>
+<tr><td class='round'>Rave anthems </td><td class='artist'>Stylo G, Sister Nancy</td><td class='title'>Badd - Radio Edit</td></tr>
+<tr><td class='round'>Rave anthems </td><td class='artist'>The Prodigy</td><td class='title'>Omen</td></tr>
+<tr><td class='round'>Rave anthems </td><td class='artist'>Birdy Nam Nam, Skrillex</td><td class='title'>Goin&#x27; In (Skrillex Goin Hard Remix)</td></tr>
+<tr><td class='round'>Rave anthems </td><td class='artist'>TIBASKO</td><td class='title'>The Limit</td></tr>
+<tr><td class='round'>Rave anthems </td><td class='artist'>Sonz Of A Loop Da Loop Era</td><td class='title'>Far out</td></tr>
+<tr><td class='round'>Rave anthems </td><td class='artist'>The Prodigy</td><td class='title'>No Good (Start the Dance)</td></tr>
+<tr><td class='round'>Rave anthems </td><td class='artist'>Liquid</td><td class='title'>Sweet Harmony</td></tr>
+<tr><td class='round'>Rave anthems </td><td class='artist'>Dance Conspiracy</td><td class='title'>Dub War - Chapter One</td></tr>
+<tr><td class='round'>Rave anthems </td><td class='artist'>Krome &amp; Time</td><td class='title'>The Slammer</td></tr>
+<tr><td class='round'>Rave anthems </td><td class='artist'>N-Trance</td><td class='title'>Set You Free</td></tr>
+<tr><td class='round'>Rave anthems </td><td class='artist'>Igorrr</td><td class='title'>Camel Dancefloor</td></tr>
+<tr><td class='round'>Rave anthems </td><td class='artist'>The Prodigy, Pendulum</td><td class='title'>Voodoo People - Pendulum Mix</td></tr>
+<tr><td class='round'>Rave anthems </td><td class='artist'>Artifact303</td><td class='title'>Beyond Lightspeed</td></tr>
+<tr><td class='round'>Festival bangers</td><td class='artist'>The Killers</td><td class='title'>Mr. Brightside</td></tr>
+<tr><td class='round'>Festival bangers</td><td class='artist'>Rudimental, John Newman</td><td class='title'>Feel the Love (feat. John Newman)</td></tr>
+<tr><td class='round'>Festival bangers</td><td class='artist'>Deftones</td><td class='title'>My Own Summer (Shove It)</td></tr>
+<tr><td class='round'>Festival bangers</td><td class='artist'>Björk</td><td class='title'>Declare Independence - Live</td></tr>
+<tr><td class='round'>Festival bangers</td><td class='artist'>Madonna</td><td class='title'>Like a Prayer</td></tr>
+<tr><td class='round'>Festival bangers</td><td class='artist'>Protoje, Chronixx, SHY FX</td><td class='title'>Who Knows (feat. Chronixx) - SHY FX Remix</td></tr>
+<tr><td class='round'>Festival bangers</td><td class='artist'>My Nu Leng, Skepsis, Duskee</td><td class='title'>Hot Flush</td></tr>
+<tr><td class='round'>Festival bangers</td><td class='artist'>Leftfield</td><td class='title'>Universal Everything</td></tr>
+<tr><td class='round'>Festival bangers</td><td class='artist'>Rage Against The Machine</td><td class='title'>Killing In The Name</td></tr>
+<tr><td class='round'>Festival bangers</td><td class='artist'>Roots Manuva</td><td class='title'>Witness (1 Hope)</td></tr>
+<tr><td class='round'>Festival bangers</td><td class='artist'>Bloc Party</td><td class='title'>Helicopter</td></tr>
+<tr><td class='round'>Festival bangers</td><td class='artist'>Benny Page</td><td class='title'>Turn Down the Lights</td></tr>
+<tr><td class='round'>Festival bangers</td><td class='artist'>De La Soul, Chaka Khan</td><td class='title'>All Good?</td></tr>
+<tr><td class='round'>Festival bangers</td><td class='artist'>Congo Natty, Rebel MC, Tenor Fly, Top Cat, General Levy, Tippa Irie, Sweetie Irie, Daddy Freddy, Benny Page</td><td class='title'>UK Allstars - Congo Natty Meets Benny Page Remix - Mixed</td></tr>
+<tr><td class='round'>Festival bangers</td><td class='artist'>Groove Armada</td><td class='title'>Superstylin&#x27; - Live</td></tr>
+<tr><td class='round'>Guilty Pleasures</td><td class='artist'>Magdalena Bay</td><td class='title'>That&#x27;s My Floor</td></tr>
+<tr><td class='round'>Guilty Pleasures</td><td class='artist'>David Gray</td><td class='title'>Babylon</td></tr>
+<tr><td class='round'>Guilty Pleasures</td><td class='artist'>PSY, CL</td><td class='title'>DADDY</td></tr>
+<tr><td class='round'>Guilty Pleasures</td><td class='artist'>Eurythmics, Annie Lennox, Dave Stewart</td><td class='title'>Sweet Dreams (Are Made of This) - 2005 Remaster</td></tr>
+<tr><td class='round'>Guilty Pleasures</td><td class='artist'>Linkin Park</td><td class='title'>The Emptiness Machine</td></tr>
+<tr><td class='round'>Guilty Pleasures</td><td class='artist'>India.Arie, Musiq Soulchild</td><td class='title'>Chocolate High</td></tr>
+<tr><td class='round'>Guilty Pleasures</td><td class='artist'>Natasha Bedingfield</td><td class='title'>Unwritten</td></tr>
+<tr><td class='round'>Guilty Pleasures</td><td class='artist'>Guns N&#x27; Roses</td><td class='title'>November Rain</td></tr>
+<tr><td class='round'>Guilty Pleasures</td><td class='artist'>Crazy Town</td><td class='title'>Butterfly</td></tr>
+<tr><td class='round'>Guilty Pleasures</td><td class='artist'>U2</td><td class='title'>Hold Me, Thrill Me, Kiss Me, Kill Me - From &#x27;Batman Forever&#x27;</td></tr>
+<tr><td class='round'>Guilty Pleasures</td><td class='artist'>Sia</td><td class='title'>Chandelier</td></tr>
+<tr><td class='round'>Guilty Pleasures</td><td class='artist'>Spongebob Squarewave</td><td class='title'>Witney Riddim</td></tr>
+<tr><td class='round'>Guilty Pleasures</td><td class='artist'>Groove Coverage</td><td class='title'>God Is a Girl</td></tr>
+<tr><td class='round'>Guilty Pleasures</td><td class='artist'>Britney Spears</td><td class='title'>Toxic</td></tr>
+<tr><td class='round'>Guilty Pleasures</td><td class='artist'>Milton Bowser</td><td class='title'>The Ride</td></tr>
+<tr><td class='round'>Awesome Obscurity</td><td class='artist'>KLIMENT</td><td class='title'>Surwa</td></tr>
+<tr><td class='round'>Awesome Obscurity</td><td class='artist'>Harry McClintock</td><td class='title'>Long Haired Preachers</td></tr>
+<tr><td class='round'>Awesome Obscurity</td><td class='artist'>Tissilawen</td><td class='title'>Tamiditine</td></tr>
+<tr><td class='round'>Awesome Obscurity</td><td class='artist'>Yorkston/Thorne/Khan</td><td class='title'>The North Carr</td></tr>
+<tr><td class='round'>Awesome Obscurity</td><td class='artist'>Vodun</td><td class='title'>Mawu</td></tr>
+<tr><td class='round'>Awesome Obscurity</td><td class='artist'>Ella Fitzgerald</td><td class='title'>How High The Moon</td></tr>
+<tr><td class='round'>Awesome Obscurity</td><td class='artist'>Icarus, 1111</td><td class='title'>Draw The Line - 1111 Remix</td></tr>
+<tr><td class='round'>Awesome Obscurity</td><td class='artist'>The Coasters</td><td class='title'>Down in Mexico</td></tr>
+<tr><td class='round'>Awesome Obscurity</td><td class='artist'>Krafty Kuts, Dynamite MC, Chali 2na</td><td class='title'>It Ain&#x27;t My Fault</td></tr>
+<tr><td class='round'>Awesome Obscurity</td><td class='artist'>Oki Dub Ainu Band</td><td class='title'>AH WAGA HOPPOU RYODO KUNASHIRI DUB</td></tr>
+<tr><td class='round'>Awesome Obscurity</td><td class='artist'>Kinny</td><td class='title'>Shrinking Violet</td></tr>
+<tr><td class='round'>Awesome Obscurity</td><td class='artist'>Bonzai</td><td class='title'>No Rest</td></tr>
+<tr><td class='round'>Awesome Obscurity</td><td class='artist'>pj</td><td class='title'>Thru Ya Area</td></tr>
+<tr><td class='round'>Awesome Obscurity</td><td class='artist'>Cardiacs</td><td class='title'>The Duck And Roger The Horse</td></tr>
+<tr><td class='round'>Awesome Obscurity</td><td class='artist'>The Budos Band</td><td class='title'>Up From the South</td></tr>
+<tr><td class='round'>New Hotness</td><td class='artist'>Obongjayar</td><td class='title'>Not In Surrender</td></tr>
+<tr><td class='round'>New Hotness</td><td class='artist'>Blooom, Wolfy Lights</td><td class='title'>Born Again</td></tr>
+<tr><td class='round'>New Hotness</td><td class='artist'>JDK</td><td class='title'>Changing</td></tr>
+<tr><td class='round'>New Hotness</td><td class='artist'>Mount Palomar, Naomi Banks</td><td class='title'>Drag</td></tr>
+<tr><td class='round'>New Hotness</td><td class='artist'>Teddy Swims</td><td class='title'>Goodbye&#x27;s Been Good to You</td></tr>
+<tr><td class='round'>New Hotness</td><td class='artist'>Barry Can&#x27;t Swim</td><td class='title'>Kimbara</td></tr>
+<tr><td class='round'>New Hotness</td><td class='artist'>Jamie xx, Honey Dijon</td><td class='title'>Baddy On The Floor</td></tr>
+<tr><td class='round'>New Hotness</td><td class='artist'>Doechii</td><td class='title'>CATFISH</td></tr>
+<tr><td class='round'>New Hotness</td><td class='artist'>Doechii</td><td class='title'>DEATH ROLL</td></tr>
+<tr><td class='round'>New Hotness</td><td class='artist'>Kings Of The Rollers, Serum, Bladerunner, Voltage</td><td class='title'>Don&#x27;t Wanna Wake Up</td></tr>
+<tr><td class='round'>New Hotness</td><td class='artist'>Ott, Balkan Bump</td><td class='title'>Muggy Boneheads</td></tr>
+<tr><td class='round'>New Hotness</td><td class='artist'>Lambrini Girls</td><td class='title'>Bad Apple</td></tr>
+<tr><td class='round'>New Hotness</td><td class='artist'>Nia Archives</td><td class='title'>Tell Me What It’s Like?</td></tr>
+<tr><td class='round'>New Hotness</td><td class='artist'>Benefits</td><td class='title'>Meat Teeth</td></tr>
+<tr><td class='round'>New Hotness</td><td class='artist'>Sully</td><td class='title'>Model Collapse</td></tr>
+<tr><td class='round'>Free Parking</td><td class='artist'>Black Sabbath</td><td class='title'>Children of the Grave (2009 Remaster)</td></tr>
+<tr><td class='round'>Free Parking</td><td class='artist'>The Streets</td><td class='title'>Don&#x27;t Mug Yourself</td></tr>
+<tr><td class='round'>Free Parking</td><td class='artist'>Tom Waits</td><td class='title'>Jockey Full Of Bourbon - 2023 Remaster</td></tr>
+<tr><td class='round'>Free Parking</td><td class='artist'>GoGo Penguin</td><td class='title'>One Percent</td></tr>
+<tr><td class='round'>Free Parking</td><td class='artist'>Flying Lotus</td><td class='title'>GNG BNG</td></tr>
+<tr><td class='round'>Free Parking</td><td class='artist'>K-65</td><td class='title'>What?</td></tr>
+<tr><td class='round'>Free Parking</td><td class='artist'>A Guy Called Gerald</td><td class='title'>Voodoo Ray</td></tr>
+<tr><td class='round'>Free Parking</td><td class='artist'>Fats Domino</td><td class='title'>Blueberry Hill</td></tr>
+<tr><td class='round'>Free Parking</td><td class='artist'>KOAN Sound</td><td class='title'>Chilli Daddy</td></tr>
+<tr><td class='round'>Free Parking</td><td class='artist'>GAUPA</td><td class='title'>Exoskeleton</td></tr>
+<tr><td class='round'>Free Parking</td><td class='artist'>Dusky</td><td class='title'>Keep On</td></tr>
+<tr><td class='round'>Free Parking</td><td class='artist'>Sister Nancy</td><td class='title'>Bam Bam</td></tr>
+<tr><td class='round'>Soundtrack songs</td><td class='artist'>N.W.A.</td><td class='title'>Fuck Tha Police</td></tr>
+<tr><td class='round'>Soundtrack songs</td><td class='artist'>Guns N&#x27; Roses</td><td class='title'>You Could Be Mine</td></tr>
+<tr><td class='round'>Soundtrack songs</td><td class='artist'>Woodkid, Arcane, League of Legends</td><td class='title'>To Ashes and Blood (from the series Arcane League of Legends)</td></tr>
+<tr><td class='round'>Soundtrack songs</td><td class='artist'>St Germain</td><td class='title'>Rose rouge</td></tr>
+<tr><td class='round'>Soundtrack songs</td><td class='artist'>John Williams</td><td class='title'>Hedwig&#x27;s Theme</td></tr>
+<tr><td class='round'>Soundtrack songs</td><td class='artist'>Iggy Pop</td><td class='title'>Lust For Life</td></tr>
+<tr><td class='round'>Soundtrack songs</td><td class='artist'>Blonde Redhead</td><td class='title'>Elephant Woman</td></tr>
+<tr><td class='round'>Soundtrack songs</td><td class='artist'>The Blind Boys Of Alabama</td><td class='title'>Way Down in the Hole</td></tr>
+<tr><td class='round'>Soundtrack songs</td><td class='artist'>Steppenwolf</td><td class='title'>Born To Be Wild - Single Version</td></tr>
+<tr><td class='round'>Soundtrack songs</td><td class='artist'>Cut Killer</td><td class='title'>La Haine</td></tr>
+<tr><td class='round'>Soundtrack songs</td><td class='artist'>Danny Elfman</td><td class='title'>Introduction (Titles)</td></tr>
+<tr><td class='round'>Soundtrack songs</td><td class='artist'>The Verve</td><td class='title'>Bitter Sweet Symphony - Remastered 2016</td></tr>
+<tr><td class='round'>Soundtrack songs</td><td class='artist'>Chuck Berry</td><td class='title'>You Never Can Tell</td></tr>
+<tr><td class='round'>Soundtrack songs</td><td class='artist'>The Divine Comedy</td><td class='title'>Songs of Love</td></tr>
+<tr><td class='round'>Soundtrack songs</td><td class='artist'>HOTEI</td><td class='title'>Battle Without Honor Or Humanity</td></tr>
+<tr><td class='round'>Soundtrack songs</td><td class='artist'>Primal Scream</td><td class='title'>Loaded - Andy Weatherall Mix</td></tr>
+<tr><td class='round'>Deep cuts</td><td class='artist'>Bob Dylan</td><td class='title'>Wigwam</td></tr>
+<tr><td class='round'>Deep cuts</td><td class='artist'>Fatboy Slim</td><td class='title'>Song for Lindy</td></tr>
+<tr><td class='round'>Deep cuts</td><td class='artist'>Jeshi, Ross from Friends</td><td class='title'>3210 - Ross from Friends Remix</td></tr>
+<tr><td class='round'>Deep cuts</td><td class='artist'>Sia</td><td class='title'>I Forgive You</td></tr>
+<tr><td class='round'>Deep cuts</td><td class='artist'>Radiohead</td><td class='title'>The Amazing Sounds of Orgy</td></tr>
+<tr><td class='round'>Deep cuts</td><td class='artist'>Squarepusher</td><td class='title'>Song: Our Underwater Torch</td></tr>
+<tr><td class='round'>Deep cuts</td><td class='artist'>Eagles</td><td class='title'>Journey of the Sorcerer - 2013 Remaster</td></tr>
+<tr><td class='round'>Deep cuts</td><td class='artist'>Lizzo</td><td class='title'>W.E.R.K. Pt. II</td></tr>
+<tr><td class='round'>Deep cuts</td><td class='artist'>Kyuss</td><td class='title'>Thong Song</td></tr>
+<tr><td class='round'>Deep cuts</td><td class='artist'>Radiohead</td><td class='title'>Spectre</td></tr>
+<tr><td class='round'>Deep cuts</td><td class='artist'>Puscifer</td><td class='title'>The Mission (M Is For Milla Mix)</td></tr>
+<tr><td class='round'>Deep cuts</td><td class='artist'>Nina Simone</td><td class='title'>Ne Me Quitte Pas</td></tr>
+<tr><td class='round'>Deep cuts</td><td class='artist'>David Bowie</td><td class='title'>Moonage Daydream - 2012 Remaster</td></tr>
+<tr><td class='round'>Deep cuts</td><td class='artist'>Jimi Hendrix</td><td class='title'>Who Knows - Live At Fillmore East, 1970 / 50th Anniversary</td></tr>
+<tr><td class='round'>Deep cuts</td><td class='artist'>The Chemical Brothers</td><td class='title'>Container Park</td></tr>
+<tr><td class='round'>Deep cuts</td><td class='artist'>Pearl Jam</td><td class='title'>Go - Remastered</td></tr>
+<tr><td class='round'>One hit wonders </td><td class='artist'>Crystal Waters</td><td class='title'>Gypsy Woman (La Da Dee La Da Da)</td></tr>
+<tr><td class='round'>One hit wonders </td><td class='artist'>4 Non Blondes</td><td class='title'>What&#x27;s Up?</td></tr>
+<tr><td class='round'>One hit wonders </td><td class='artist'>B-complex</td><td class='title'>Beautiful Lies</td></tr>
+<tr><td class='round'>One hit wonders </td><td class='artist'>Babylon Zoo</td><td class='title'>Spaceman</td></tr>
+<tr><td class='round'>One hit wonders </td><td class='artist'>Deee-Lite</td><td class='title'>Groove Is in the Heart</td></tr>
+<tr><td class='round'>One hit wonders </td><td class='artist'>Alannah Myles</td><td class='title'>Black Velvet</td></tr>
+<tr><td class='round'>One hit wonders </td><td class='artist'>The Mock Turtles</td><td class='title'>Can You Dig It?</td></tr>
+<tr><td class='round'>One hit wonders </td><td class='artist'>Beats International</td><td class='title'>Dub Be Good To Me</td></tr>
+<tr><td class='round'>One hit wonders </td><td class='artist'>Dead Prez</td><td class='title'>Hip-Hop</td></tr>
+<tr><td class='round'>One hit wonders </td><td class='artist'>Nena</td><td class='title'>99 Luftballons</td></tr>
+<tr><td class='round'>One hit wonders </td><td class='artist'>iNi Kamoze, Salaam Remi</td><td class='title'>Here Comes the Hotstepper - Heartical Mix</td></tr>
+<tr><td class='round'>One hit wonders </td><td class='artist'>Loleatta Holloway</td><td class='title'>Love Sensation</td></tr>
+<tr><td class='round'>One hit wonders </td><td class='artist'>White Town</td><td class='title'>Your Woman</td></tr>
+<tr><td class='round'>One hit wonders </td><td class='artist'>Vanilla Ice</td><td class='title'>Ice Ice Baby</td></tr>
+<tr><td class='round'>One hit wonders </td><td class='artist'>Drowning Pool</td><td class='title'>Bodies</td></tr>
+<tr><td class='round'>One hit wonders </td><td class='artist'>Haddaway</td><td class='title'>What Is Love - 7  Mix</td></tr>
+<tr><td class='round'>Illicit tunes </td><td class='artist'>John Holt</td><td class='title'>Police In Helicopter</td></tr>
+<tr><td class='round'>Illicit tunes </td><td class='artist'>Kendrick Lamar</td><td class='title'>Swimming Pools (Drank)</td></tr>
+<tr><td class='round'>Illicit tunes </td><td class='artist'>The Weeknd</td><td class='title'>Can&#x27;t Feel My Face</td></tr>
+<tr><td class='round'>Illicit tunes </td><td class='artist'>Shpongle</td><td class='title'>Around the World in a Tea Daze - Remastered</td></tr>
+<tr><td class='round'>Illicit tunes </td><td class='artist'>Eric Clapton</td><td class='title'>Cocaine</td></tr>
+<tr><td class='round'>Illicit tunes </td><td class='artist'>Grandmaster Flash, Grandmaster Melle Mel</td><td class='title'>White Lines (Don&#x27;t Do It)</td></tr>
+<tr><td class='round'>Illicit tunes </td><td class='artist'>Snoop Dogg</td><td class='title'>Gin and Juice</td></tr>
+<tr><td class='round'>Illicit tunes </td><td class='artist'>Bob Dylan</td><td class='title'>Mr. Tambourine Man</td></tr>
+<tr><td class='round'>Illicit tunes </td><td class='artist'>Supa Ape, Lady Soul</td><td class='title'>Bright Lights</td></tr>
+<tr><td class='round'>Illicit tunes </td><td class='artist'>KNEECAP</td><td class='title'>Rhino Ket</td></tr>
+<tr><td class='round'>Illicit tunes </td><td class='artist'>Jefferson Airplane</td><td class='title'>White Rabbit</td></tr>
+<tr><td class='round'>Illicit tunes </td><td class='artist'>clipping.</td><td class='title'>Enlacing</td></tr>
+<tr><td class='round'>Illicit tunes </td><td class='artist'>Collie Buddz</td><td class='title'>Come Around</td></tr>
+<tr><td class='round'>Illicit tunes </td><td class='artist'>Wildcookie, Anthony Mills, Freddie Cruger</td><td class='title'>Heroine</td></tr>
+<tr><td class='round'>Illicit tunes </td><td class='artist'>A Perfect Circle</td><td class='title'>Weak And Powerless</td></tr>
+<tr><td class='round'>Illicit tunes </td><td class='artist'>Curtis Mayfield</td><td class='title'>Pusherman</td></tr>
+<tr><td class='round'>Covers</td><td class='artist'>Reel Big Fish</td><td class='title'>Brown Eyed Girl</td></tr>
+<tr><td class='round'>Covers</td><td class='artist'>Budapest Bár</td><td class='title'>Money, Money, Money</td></tr>
+<tr><td class='round'>Covers</td><td class='artist'>Fugees, Ms. Lauryn Hill</td><td class='title'>Killing Me Softly With His Song</td></tr>
+<tr><td class='round'>Covers</td><td class='artist'>Led Zeppelin</td><td class='title'>Dazed and Confused - Remaster</td></tr>
+<tr><td class='round'>Covers</td><td class='artist'>Ella Fitzgerald</td><td class='title'>Sunshine of Your Love</td></tr>
+<tr><td class='round'>Covers</td><td class='artist'>Jimi Hendrix</td><td class='title'>All Along the Watchtower</td></tr>
+<tr><td class='round'>Covers</td><td class='artist'>Nick Mulvey</td><td class='title'>Look At Miss Ohio</td></tr>
+<tr><td class='round'>Covers</td><td class='artist'>Poppy</td><td class='title'>Spit</td></tr>
+<tr><td class='round'>Covers</td><td class='artist'>Marika Hackman</td><td class='title'>I Follow Rivers</td></tr>
+<tr><td class='round'>Covers</td><td class='artist'>Jeff Buckley</td><td class='title'>Hallelujah</td></tr>
+<tr><td class='round'>Covers</td><td class='artist'>Rage Against The Machine</td><td class='title'>Renegades Of Funk</td></tr>
+<tr><td class='round'>Covers</td><td class='artist'>Fantomas</td><td class='title'>Rosemary&#x27;s Baby</td></tr>
+<tr><td class='round'>Covers</td><td class='artist'>William Shatner</td><td class='title'>Common People</td></tr>
+<tr><td class='round'>Covers</td><td class='artist'>Jamie Lenman</td><td class='title'>Killer</td></tr>
+<tr><td class='round'>Covers</td><td class='artist'>The Be Good Tanyas</td><td class='title'>In My Time Of Dying</td></tr>
+<tr><td class='round'>Covers</td><td class='artist'>UB40</td><td class='title'>(I Can&#x27;t Help) Falling In Love With You</td></tr>
+<tr><td class='round'>Unwrapped 2024</td><td class='artist'>The Halluci Nation, Yasiin Bey, NARCY, Black Bear</td><td class='title'>R.E.D.</td></tr>
+<tr><td class='round'>Unwrapped 2024</td><td class='artist'>Jorja Smith, Shaybo</td><td class='title'>Bussdown (feat. Shaybo)</td></tr>
+<tr><td class='round'>Unwrapped 2024</td><td class='artist'>Nobot</td><td class='title'>Crystal Creatures</td></tr>
+<tr><td class='round'>Unwrapped 2024</td><td class='artist'>Dubrunner</td><td class='title'>Shangdao&#x27;s Revenge</td></tr>
+<tr><td class='round'>Unwrapped 2024</td><td class='artist'>Jess Bays, Poppy Baskcomb</td><td class='title'>Temptation (feat. Poppy Baskcomb)</td></tr>
+<tr><td class='round'>Unwrapped 2024</td><td class='artist'>KAROL G</td><td class='title'>PROVENZA</td></tr>
+<tr><td class='round'>Unwrapped 2024</td><td class='artist'>The Glitch Mob</td><td class='title'>E-Motion</td></tr>
+<tr><td class='round'>Unwrapped 2024</td><td class='artist'>HAAi, Jon Hopkins, KAM-BU</td><td class='title'>Always Ascending</td></tr>
+<tr><td class='round'>Unwrapped 2024</td><td class='artist'>Ronan Hardiman</td><td class='title'>Lord Of The Dance</td></tr>
+<tr><td class='round'>Unwrapped 2024</td><td class='artist'>clipping.</td><td class='title'>Nothing is Safe</td></tr>
+<tr><td class='round'>Unwrapped 2024</td><td class='artist'>IDLES, LCD Soundsystem</td><td class='title'>Dancer</td></tr>
+<tr><td class='round'>Unwrapped 2024</td><td class='artist'>il:lo</td><td class='title'>Aija</td></tr>
+<tr><td class='round'>Unwrapped 2024</td><td class='artist'>Parliament</td><td class='title'>Flashlight</td></tr>
+<tr><td class='round'>Unwrapped 2024</td><td class='artist'>Zeal &amp; Ardor</td><td class='title'>Clawing out</td></tr>
+<tr><td class='round'>Unwrapped 2024</td><td class='artist'>Warren G, Adina Howard</td><td class='title'>What&#x27;s Love Got To Do With It</td></tr>
+<tr><td class='round'>Unwrapped 2024</td><td class='artist'>Terry Callier</td><td class='title'>Lazarus Man</td></tr>
+<tr><td class='round'>Lay songs</td><td class='artist'>BICEP, Clara La San</td><td class='title'>Water</td></tr>
+<tr><td class='round'>Lay songs</td><td class='artist'>Röyksopp, Robyn</td><td class='title'>Sayit</td></tr>
+<tr><td class='round'>Lay songs</td><td class='artist'>Roni Size, Reprazent, Peter Kruder</td><td class='title'>Heroes - Kruder Long Loose Bossa / Edit</td></tr>
+<tr><td class='round'>Lay songs</td><td class='artist'>David Bowie</td><td class='title'>Five Years - 2012 Remaster</td></tr>
+<tr><td class='round'>Lay songs</td><td class='artist'>Buffalo Springfield</td><td class='title'>For What It&#x27;s Worth</td></tr>
+<tr><td class='round'>Lay songs</td><td class='artist'>Nine Inch Nails</td><td class='title'>Closer</td></tr>
+<tr><td class='round'>Lay songs</td><td class='artist'>Glass Animals</td><td class='title'>Flip</td></tr>
+<tr><td class='round'>Lay songs</td><td class='artist'>Omah Lay</td><td class='title'>bend you</td></tr>
+<tr><td class='round'>Lay songs</td><td class='artist'>Queens of the Stone Age</td><td class='title'>Make It Wit Chu</td></tr>
+<tr><td class='round'>Lay songs</td><td class='artist'>Arctic Monkeys</td><td class='title'>Do I Wanna Know?</td></tr>
+<tr><td class='round'>Lay songs</td><td class='artist'>Marvin Gaye</td><td class='title'>Let&#x27;s Get It On</td></tr>
+<tr><td class='round'>Lay songs</td><td class='artist'>Hanayo</td><td class='title'>Joe Le Taxi</td></tr>
+<tr><td class='round'>Lay songs</td><td class='artist'>Keith Sweat</td><td class='title'>Twisted</td></tr>
+<tr><td class='round'>Lay songs</td><td class='artist'>Divinyls</td><td class='title'>I Touch Myself</td></tr>
+<tr><td class='round'>Lay songs</td><td class='artist'>Pretty Lights</td><td class='title'>Around the Block (feat. Talib Kweli)</td></tr>
+<tr><td class='round'>Lay songs</td><td class='artist'>Massive Attack, Horace Andy</td><td class='title'>Angel</td></tr>
+<tr><td class='round'>In Memoriam</td><td class='artist'>Prince</td><td class='title'>The Most Beautiful Girl In the World</td></tr>
+<tr><td class='round'>In Memoriam</td><td class='artist'>Mark Lanegan</td><td class='title'>One Way Street</td></tr>
+<tr><td class='round'>In Memoriam</td><td class='artist'>Chris Cornell</td><td class='title'>Nothing Compares 2 U - Live At SiriusXM/2015</td></tr>
+<tr><td class='round'>In Memoriam</td><td class='artist'>Sam Cooke</td><td class='title'>A Change Is Gonna Come</td></tr>
+<tr><td class='round'>In Memoriam</td><td class='artist'>Édith Piaf</td><td class='title'>Padam padam</td></tr>
+<tr><td class='round'>In Memoriam</td><td class='artist'>TLC</td><td class='title'>No Scrubs</td></tr>
+<tr><td class='round'>In Memoriam</td><td class='artist'>The Cranberries</td><td class='title'>Zombie</td></tr>
+<tr><td class='round'>In Memoriam</td><td class='artist'>Mobb Deep</td><td class='title'>Shook Ones, Pt. II</td></tr>
+<tr><td class='round'>In Memoriam</td><td class='artist'>Michael Jackson</td><td class='title'>Beat It</td></tr>
+<tr><td class='round'>In Memoriam</td><td class='artist'>Muddy Waters</td><td class='title'>You Can&#x27;t Lose What You Ain&#x27;t Never Had</td></tr>
+<tr><td class='round'>In Memoriam</td><td class='artist'>Fela Kuti</td><td class='title'>Zombie</td></tr>
+<tr><td class='round'>In Memoriam</td><td class='artist'>The Doors</td><td class='title'>When the Music&#x27;s Over</td></tr>
+<tr><td class='round'>In Memoriam</td><td class='artist'>Pendulum, MC Fats, TC</td><td class='title'>Plasticworld</td></tr>
+<tr><td class='round'>In Memoriam</td><td class='artist'>Nirvana</td><td class='title'>Where Did You Sleep Last Night - Live</td></tr>
+<tr><td class='round'>In Memoriam</td><td class='artist'>Linkin Park</td><td class='title'>In the End</td></tr>
+<tr><td class='round'>In Memoriam</td><td class='artist'>Joy Division</td><td class='title'>Transmission</td></tr>
+<tr><td class='round'>In Memoriam</td><td class='artist'>Bob Marley &amp; The Wailers</td><td class='title'>One Love / People Get Ready</td></tr>
+<tr><td class='round'>Grrrl Power</td><td class='artist'>Dawn Penn</td><td class='title'>You Don&#x27;t Love Me (No, No, No) - Extended Mix</td></tr>
+<tr><td class='round'>Grrrl Power</td><td class='artist'>Salt-N-Pepa</td><td class='title'>Shoop</td></tr>
+<tr><td class='round'>Grrrl Power</td><td class='artist'>Björk</td><td class='title'>Jóga</td></tr>
+<tr><td class='round'>Grrrl Power</td><td class='artist'>Amyl and The Sniffers</td><td class='title'>Guided by Angels</td></tr>
+<tr><td class='round'>Grrrl Power</td><td class='artist'>Beyoncé</td><td class='title'>Run the World (Girls)</td></tr>
+<tr><td class='round'>Grrrl Power</td><td class='artist'>Amy Winehouse</td><td class='title'>Back To Black</td></tr>
+<tr><td class='round'>Grrrl Power</td><td class='artist'>Janis Joplin</td><td class='title'>Piece of My Heart</td></tr>
+<tr><td class='round'>Grrrl Power</td><td class='artist'>Katy B</td><td class='title'>Katy on a Mission</td></tr>
+<tr><td class='round'>Grrrl Power</td><td class='artist'>Tina Turner</td><td class='title'>What&#x27;s Love Got to Do with It</td></tr>
+<tr><td class='round'>Grrrl Power</td><td class='artist'>Aretha Franklin</td><td class='title'>Think</td></tr>
+<tr><td class='round'>Grrrl Power</td><td class='artist'>Voice of Baceprot</td><td class='title'>School Revolution</td></tr>
+<tr><td class='round'>Grrrl Power</td><td class='artist'>Trillary Banks</td><td class='title'>Last Man Standing</td></tr>
+<tr><td class='round'>Grrrl Power</td><td class='artist'>Lesley Gore</td><td class='title'>You Don&#x27;t Own Me</td></tr>
+<tr><td class='round'>Grrrl Power</td><td class='artist'>Cyndi Lauper</td><td class='title'>Time After Time</td></tr>
+<tr><td class='round'>Grrrl Power</td><td class='artist'>Gloria Gaynor</td><td class='title'>I Will Survive</td></tr>
+<tr><td class='round'>Grrrl Power</td><td class='artist'>Hercules &amp; Love Affair</td><td class='title'>Blind</td></tr>
+<tr><td class='round'>Grrrl Power</td><td class='artist'>Aretha Franklin</td><td class='title'>Respect</td></tr>
+<tr><td class='round'>Pump Me Up</td><td class='artist'>The Prototypes</td><td class='title'>Rocket Guns Blazin&#x27;</td></tr>
+<tr><td class='round'>Pump Me Up</td><td class='artist'>Pendulum, Tenor Fly, MC Spyda, DJ Fresh</td><td class='title'>Tarantula - Original Mix</td></tr>
+<tr><td class='round'>Pump Me Up</td><td class='artist'>Public Domain</td><td class='title'>Operation Blade (Bass In The Place) (7  Radio Mix)</td></tr>
+<tr><td class='round'>Pump Me Up</td><td class='artist'>W. H. Lung</td><td class='title'>Inspiration!</td></tr>
+<tr><td class='round'>Pump Me Up</td><td class='artist'>Technotronic</td><td class='title'>Pump Up The Jam</td></tr>
+<tr><td class='round'>Pump Me Up</td><td class='artist'>Missy Elliott, Basement Jaxx</td><td class='title'>4 My People - Basement Jaxx Remix; Radio Edit</td></tr>
+<tr><td class='round'>Pump Me Up</td><td class='artist'>Survivor</td><td class='title'>Eye of the Tiger</td></tr>
+<tr><td class='round'>Pump Me Up</td><td class='artist'>King Gizzard &amp; The Lizard Wizard</td><td class='title'>Rattlesnake</td></tr>
+<tr><td class='round'>Pump Me Up</td><td class='artist'>Krafty Kuts, Freestylers, Dynamite MC</td><td class='title'>Dynamite Love (Krafty Kuts vs. Freestylers)</td></tr>
+<tr><td class='round'>Pump Me Up</td><td class='artist'>DJ Fresh</td><td class='title'>Gold Dust - Radio Edit</td></tr>
+<tr><td class='round'>Pump Me Up</td><td class='artist'>Yello</td><td class='title'>Oh Yeah</td></tr>
+<tr><td class='round'>Pump Me Up</td><td class='artist'>Tina Turner</td><td class='title'>Proud Mary</td></tr>
+<tr><td class='round'>Pump Me Up</td><td class='artist'>BZ</td><td class='title'>2 G&#x27;s</td></tr>
+<tr><td class='round'>Pump Me Up</td><td class='artist'>House Of Pain</td><td class='title'>Jump Around</td></tr>
+<tr><td class='round'>Pump Me Up</td><td class='artist'>Kelis, Machinedrum</td><td class='title'>Runnin&#x27; - Machinedrum Remix</td></tr>
+<tr><td class='round'>Cheer Up!</td><td class='artist'>Gerry Cinnamon</td><td class='title'>Canter</td></tr>
+<tr><td class='round'>Cheer Up!</td><td class='artist'>The Smiths</td><td class='title'>There Is a Light That Never Goes Out - 2011 Remaster</td></tr>
+<tr><td class='round'>Cheer Up!</td><td class='artist'>Nine Inch Nails</td><td class='title'>Somewhat Damaged</td></tr>
+<tr><td class='round'>Cheer Up!</td><td class='artist'>PEPPERTONES</td><td class='title'>STEP</td></tr>
+<tr><td class='round'>Cheer Up!</td><td class='artist'>Earth, Wind &amp; Fire</td><td class='title'>September</td></tr>
+<tr><td class='round'>Cheer Up!</td><td class='artist'>Aphex Twin</td><td class='title'>Analogue Bubblebath</td></tr>
+<tr><td class='round'>Cheer Up!</td><td class='artist'>Goldfinger</td><td class='title'>Superman</td></tr>
+<tr><td class='round'>Cheer Up!</td><td class='artist'>T. Rex</td><td class='title'>Cosmic Dancer</td></tr>
+<tr><td class='round'>Cheer Up!</td><td class='artist'>Primal Scream</td><td class='title'>Movin&#x27; on Up</td></tr>
+<tr><td class='round'>Cheer Up!</td><td class='artist'>Bob Marley &amp; The Wailers</td><td class='title'>Three Little Birds</td></tr>
+<tr><td class='round'>Thanks, Mum and Dad</td><td class='artist'>Nirvana</td><td class='title'>The Man Who Sold The World - Live</td></tr>
+<tr><td class='round'>Thanks, Mum and Dad</td><td class='artist'>Lisa Stansfield, Ian Devaney, Andy Morris</td><td class='title'>All Around the World - Remastered</td></tr>
+<tr><td class='round'>Thanks, Mum and Dad</td><td class='artist'>Oasis</td><td class='title'>Wonderwall</td></tr>
+<tr><td class='round'>Thanks, Mum and Dad</td><td class='artist'>Parliament</td><td class='title'>Flash Light</td></tr>
+<tr><td class='round'>Thanks, Mum and Dad</td><td class='artist'>Paul Simon, Good Rockin&#x27; Doopsie, The Twisters</td><td class='title'>That Was Your Mother (with Good Rockin&#x27; Doopsie &amp; The Twisters)</td></tr>
+<tr><td class='round'>Thanks, Mum and Dad</td><td class='artist'>ABBA</td><td class='title'>Gimme! Gimme! Gimme! (A Man After Midnight)</td></tr>
+<tr><td class='round'>Thanks, Mum and Dad</td><td class='artist'>Mark Knopfler</td><td class='title'>Wild Theme</td></tr>
+<tr><td class='round'>Thanks, Mum and Dad</td><td class='artist'>David Bowie</td><td class='title'>Life on Mars? - 2015 Remaster</td></tr>
+<tr><td class='round'>Thanks, Mum and Dad</td><td class='artist'>Paula Abdul</td><td class='title'>Straight Up</td></tr>
+<tr><td class='round'>Thanks, Mum and Dad</td><td class='artist'>Miami Sound Machine</td><td class='title'>Rhythm Is Gonna Get You</td></tr>
+<tr><td class='round'>Thanks, Mum and Dad</td><td class='artist'>The Prodigy</td><td class='title'>Firestarter</td></tr>
+<tr><td class='round'>Thanks, Mum and Dad</td><td class='artist'>The Beatles</td><td class='title'>Let It Be - Remastered 2009</td></tr>
+
+</tbody>
+</table>
+<div id="noresults" class="no-results" style="display:none;">No matches found</div>
+</div>
+</div>
+<script>
+const input = document.getElementById('search');
+const tbody = document.getElementById('songs').getElementsByTagName('tbody')[0];
+const rows = Array.from(tbody.getElementsByTagName('tr'));
+const noresults = document.getElementById('noresults');
+input.addEventListener('input', function(e) {
+    const q = e.target.value.trim().toLowerCase();
+    if (!q) {
+        rows.forEach(r => r.style.display='');
+        noresults.style.display = 'none';
+        return;
+    }
+    let visible = 0;
+    rows.forEach(r => {
+        const text = r.textContent.toLowerCase();
+        if (text.indexOf(q) !== -1) {
+            r.style.display = '';
+            visible += 1;
+        } else {
+            r.style.display = 'none';
+        }
+    });
+    noresults.style.display = (visible===0 ? '' : 'none');
+});
+document.addEventListener('keydown', function(e){
+    if (e.key === '/') {
+        const el = document.activeElement;
+        if (el && (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA')) return;
+        e.preventDefault();
+        input.focus();
+        input.select();
+    }
+});
+</script>
+</body>
+</html>
